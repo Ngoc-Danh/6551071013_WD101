@@ -1,0 +1,86 @@
+css
+body {
+  font-family: "Helvetica Neue", Time New Roman, sans-serif;
+  background: #fff;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  text-align: center;
+  margin-top: 44px;
+}
+
+.h1 {
+  font-size: 33px;
+  font-weight: 620;
+  color: #0c0c0c;
+}
+
+p {
+  color: #777;
+  font-size: 16px;
+  line-height: 1.6;
+  max-width: 500px;
+  margin: 10px auto 40px auto;
+}
+.product-list {
+  display: flex;
+  justify-content: center;
+  gap: 55px;
+  margin-bottom: 21px;
+}
+
+.product-item {
+  text-align: center;
+}
+
+.product-img {
+  width: 222x;
+  height: 222px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.product-img:hover {
+  transform: scale(1.05);
+}
+
+.product-item h5 {
+  margin: 14px 0 8px;
+  font-weight: bold;
+  color: #333;
+}
+.btn-shop {
+  background-color: #158730;
+  border: none;
+  color: white;
+  padding: 4px 13px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.1s ease;
+}
+
+.btn-shop:hover {
+  background-color: #29b94a;
+}
+.toggleBtn {
+  background-color: #c00;
+  color: #fff;
+  border: none;
+  padding: 11px 22px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.3s ease;
+}
+
+.toggleBtn:hover {
+  background-color: #910;
+}
+
+
+

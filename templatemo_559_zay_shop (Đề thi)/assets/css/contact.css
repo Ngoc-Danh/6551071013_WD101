@@ -1,0 +1,64 @@
+.row {
+  max-width: 900px;
+  margin: 40px auto;
+  background: #f0f0f0;
+  padding: 30px 40px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.form-row {
+  display: flex;
+  gap: 20px; 
+}
+
+.form-group {
+  flex: 1;
+}
+#registerForm > div {
+  margin-bottom: 15px;
+}
+label {
+  display: block;
+  font-weight: 620;
+  margin-bottom: 5px;
+  color: #f0ecec;
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+  width: 100%;
+  padding: 6px 11px;
+  border: 2px solid #d6d5d5;
+  border-radius: 3px;
+  font-size: 12px;
+  box-sizing: border-box;
+}
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #3ab43e;
+  outline: none;
+}
+.btn {
+  background-color: #2f8b32;
+  color: white;
+  border: none;
+  border-radius: 2px;
+  padding: 11px 22px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background-color 0.1s;
+}
+
+.btn:hover {
+  background-color: #3a973f;
+}
+#errorMsg {
+  color: red;
+  font-size: 13px;
+  margin-top: 11px;
+}
